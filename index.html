@@ -13,7 +13,7 @@
     <a href="#top" class="logo">Maithili Datta</a>
 
     <nav class="nav">
-      <a href="#about">About</a>
+      <a href="#Case Studies">Case Studies</a>
       <a href="#work">Work</a>
       <a href="#skills">Skills</a>
       <a href="#publications">Publications</a>
@@ -35,10 +35,16 @@
 
       <div class="hero-intro-wide">
         <p class="intro">
-          I am a PhD researcher at the Max Planck Institute for Chemical Ecology, working at the
-          interface of protein biochemistry, metabolomics, and biosynthetic pathway discovery.
-          My research focuses on identifying, expressing, and characterizing enzymes that shape
-          specialized metabolites, with a focus on enzyme evolution, catalytic mechanism, and protein design.
+          I am a PhD researcher at the Max Planck Institute for Chemical Ecology, 
+          working at the interface of protein biochemistry, metabolomics, and biosynthetic pathway discovery. 
+          I recently submitted my thesis and currently looking forward to new opportunities. My scientific work centers on 
+          discovering how enzymes create chemical diversity, how they have evolved over time, their structure-function relationship 
+          and more. During my PhD, I investigated the ants’ iridoid biosynthesis pathway, which combines multiple enzymatic steps to 
+          synthesize small yet potent compounds necessary for the insects’ defense. My study combines transcriptomics, 
+          gene cloning, heterologous expression of proteins, enzyme assays, GC-MS/LC-MS analysis, phylogenetics, and 
+          structural modeling to identify catalytic steps involved in such specialized metabolic pathway. Fascinated 
+          with the tiny molecules (whom we call proteins) and their ability, I aim to apply this expertise toward protein 
+          engineering, biocatalysis, natural product biosynthesis, and AI-guided protein design.
         </p>
 
         <div class="buttons">
@@ -48,22 +54,86 @@
       </div>
     </section>
 
-    <section id="about" class="section">
-      <div class="section-label">About</div>
-      <div class="section-content text-block">
-        <p>
-          I am a Scientist working at the interface of enzyme function, omics, and protein design. My scientific work centers on discovering how enzymes create chemical diversity. During my PhD,
-          I investigated the biosynthesis of iridoids in ants, combining transcriptomics, gene cloning,
-          heterologous expression, enzyme assays, GC-MS/LC-MS analysis, phylogenetics, and structural modeling
-          to identify catalytic steps in a specialized metabolic pathway.
-        </p>
-        <p>
-          I am especially interested in how protein sequence and structure determine catalytic activity,
-          substrate specificity, and pathway-level function. I aim to apply this expertise toward enzyme
-          engineering, biocatalysis, natural product biosynthesis, and AI-guided protein design.
-        </p>
+    <section id="case-studies" class="section">
+      <div class="section-label">Case Studies</div>
+      <div class="section-container">
+
+        <div class="case-study-card">
+          <p class="case-number">01</p>
+
+          <h3>Evolution of hydroxygeraniol oxidase in insects</h3>
+
+          <p>
+            Iridoids are chemically diverse compound! Interesting ones, as they can be found in both plants and also, in insects! 
+            The chemical presence of these compounds spanning two distinct kingdoms of life makes them appealing to study the 
+            chemical connection and evolution between species!
+          <p>
+            I investigated the biosynthesis of iridoids in ants and as part of the project I was studying the catalysis of hydroxygeraniol 
+            oxidase (HGO), which perform a very crucial step in this pathway. These enzymes oxidize bis-alcohol to bis-aldehyde, that later 
+            on forms the core structure of iridoids. In plants, HGOs are well-characterized, but insect HGOs are not! So, I started studying 
+            not only the ant HGOs but also gathered details of a few (two) other HGOs that are known in insects. My work focused on structure 
+            and function comparison to understand how similar chemistry evolved across species. I combined transcriptomics-guided candidate 
+            selection, phylogenetic analysis, recombinant enzyme characterization, AlphaFold-based structural modeling to compare insect HGOs
+            with known plant HGOs. The insect HGOs showed a pattern of convergent evolution while comparing their sequence, structure, function, 
+            ancestry and phylogenetic placements. When compared to plants, the path of convergent evolution became more prominent. 
+          </p>
+
+          <img 
+            src="HGOs.png" 
+            alt="Phylogeny and structural comparison of hydroxygeraniol oxidases"
+            class="case-study-image"
+          >
+
+          <p class="image-description">
+            <strong>Evolutionary aspect HGOs. (A) Phylogeny of oxidoreductases,</strong> the phylogenetic tree was made with 107 oxidoreductases from different insects. 
+            The tree clusters four different subclass of an enzyme superfamily, the HGOs clusters together under the class I subclass. <strong>(B) Insect HGOs 
+            vs Plant HGOs,</strong> beetles’ Pc8HGO is a GMC oxidoreductase whereas ant HGOs and aphid HGO are not. Comparing them to plants, the picture of 
+            convergent evolution becomes clearer as plants recruit a totally different class of enzymes for this catalysis.
+          </p>
+
+          <h4>Result</h4>
+
+          <p>
+            This work led to the identification and characterization of a key enzyme involved in ant iridoid
+            biosynthesis, providing insight into pathway evolution and convergent biochemical innovation.
+          </p>
+        </div>
+
+        <!-- <div class="case-study-card">
+          <p class="case-number">02</p>
+
+          <h3>Second case study title</h3>
+
+          <p>
+            Add a short description of your second project here.
+          </p>
+
+          <h4>Approach</h4>
+
+          <p>
+            Add the experimental, computational, or analytical approach used in this case study.
+          </p>
+
+          <img 
+            src="second-image-name.png" 
+            alt="Brief description of second case study image"
+            class="case-study-image"
+          >
+
+          <p class="image-description">
+            Add a short explanation of what the image shows and why it matters.
+          </p>
+
+          <h4>Result</h4>
+
+          <p>
+            Add the main outcome, discovery, or impact of this case study.
+          </p>
+        </div>-- -->
+
       </div>
     </section>
+
 
     <section id="work" class="section">
       <div class="section-label">Selected Work</div>
@@ -73,9 +143,19 @@
           <div>
             <h3>Discovery of geraniol 8-hydroxylase activity in Argentine ant iridoid biosynthesis</h3>
             <p>
-              Identified and characterized a cytochrome P450 involved in geraniol hydroxylation using
-              transcriptome-guided candidate selection, yeast microsomal expression, GC-MS product detection,
-              structural modeling, and phylogenetic analysis.
+              Iridoids are bicyclic monoterpenoids that function as defense and signaling compounds in both plants and insects. 
+              Although recent research suggested that iridoids evolved independently in these two kingdoms of life, it remained 
+              unclear whether independent evolution of iridoid biosynthesis also occurred across different insect lineages. In 
+              order to gain insight into the evolution of iridoids in insects, we examined the first committed step of iridoid 
+              biosynthesis, the hydroxylation of geraniol to 8-hydroxygeraniol, in the Argentine ant (<em>Linepithema humile</em>) of the 
+              order Hymenoptera. This transformation is typically catalyzed by cytochrome P450 monooxygenases in both plants and 
+              insects. By integrating transcriptomic and metabolomic analyses across various body parts, we identified candidate 
+              P450 genes potentially involved in this reaction. The candidate genes were heterologously expressed in yeast, and 
+              enzyme activity was assessed by supplying geraniol to the yeast cultures. One candidate P450 enzyme displayed geraniol 
+              8-hydroxylase (G8H) activity and was designated LhG8H. Phylogenetic analysis showed that LhG8H is evolutionarily distinct 
+              from previously characterized G8H enzymes in the pea aphid (<em>Acyrthosiphon pisum</em>) of the order Hemiptera and the mustard 
+              leaf beetle (<em>Phaedon cochleariae</em>) of the order Coleoptera. These results support the hypothesis that geraniol 8-hydroxylase 
+              activity, a key step in iridoid biosynthesis, evolved independently within the insect orders Hymenoptera, Hemiptera, and Coleoptera.
             </p>
             <p class="tags">P450s · Yeast microsomes · GC-MS · AlphaFold · Phylogenetics · Enzyme functional evolution</p>
             <a class="work-link" href="https://www.sciencedirect.com/science/article/pii/S0965174825001857" target="_blank">
@@ -94,7 +174,7 @@
             </p>
             <p class="tags">Protein expression and purification · Enzyme assays · Substrate specificity · Protein structure verification </p>
             <a class="work-link" href="PASTE-YOUR-LINK-HERE" target="_blank">
-              not yet published.
+              Manuscript under preparation →
             </a>
           </div>
         </article>
@@ -119,8 +199,15 @@
           <div>
             <h3><em>β</em>-glucosidase characterization for biomass conversion</h3>
             <p>
-              Characterized a thermotolerant and glucose-tolerant <em>β</em>-glucosidase relevant to lignocellulosic
-              biomass hydrolysis, establishing a foundation in enzyme kinetics and industrial biocatalysis.
+              During biomass saccharification, the accumulation of glucose can inhibit <em>β</em>-glucosidase activity, leading to cellobiose buildup and the subsequent 
+              inhibition of other cellulolytic enzymes. Therefore, glucose-tolerant and highly active <em>β</em>-glucosidases are essential for efficient biomass hydrolysis. 
+              Freshwater is also a key component of many biotechnological processes and contributes significantly to their environmental and economic costs. In contrast, 
+              seawater is abundant, yet relatively few biocatalytic processes have been developed to utilize it effectively. To address both challenges, we characterized 
+              the hyperthermophilic enzyme B9L147 from <em>Thermomicrobium roseum</em>, evaluated its activity in seawater, and compared its performance with industrial 
+              benchmark enzymes. B9L147 was cloned and expressed in <em>Escherichia coli</em>. Its kinetic properties, stability, and glucose tolerance were maintained 
+              in seawater, unlike those of commercial enzyme preparations. Both B9L147 and its mutated version (V169C) displayed strong synergistic activity when supplemented 
+              with commercial cellulases and with enzymes cloned and overexpressed in our laboratory. Overall, this study provides a framework for developing seawater-tolerant 
+              in vitro saccharification systems for biomass hydrolysis and supports the sustainable production of biofuels and biochemicals from lignocellulosic biomass.
             </p>
             <p class="tags">Enzyme kinetics · HPLC · UV-Vis spectroscopy · Protein engineering · Biocatalysis · Biofuel production</p>
             <a class="work-link" href="https://pubs.rsc.org/en/content/articlelanding/2021/gc/d1gc01357b" target="_blank">
@@ -156,7 +243,7 @@
         </div>
         <div>
           <h3>Computation</h3>
-          <p> data analysis with Python and R, AlphaFold, docking, PyMOL, phylogenetics, statistical analysis, IQ-TREE, MEGA, differential gene expression analysis.</p>
+          <p> data analysis with Python and R, bash, AlphaFold, docking, PyMOL, phylogenetics, statistical analysis, IQ-TREE, MEGA, differential gene expression analysis.</p>
         </div>
       </div>
     </section>
